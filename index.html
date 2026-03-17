@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quantifiers</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f5f3ef;
+    color: #222;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.logo {
+    width: 70px;
+    height: 70px;
+    background: black;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    flex-direction: column;
+    font-size: 14px;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.note {
+    font-size: 14px;
+    font-style: italic;
+    max-width: 200px;
+    text-align: right;
+}
+
+/* GRID */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+/* CARD */
+.card {
+    background: #e9e4dc;
+    padding: 20px;
+    border-radius: 15px;
+    min-height: 240px;
+}
+
+.card h3 {
+    text-align: center;
+    margin-top: 0;
+    font-size: 22px;
+}
+
+.card p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.examples {
+    margin-top: 10px;
+}
+
+.examples li {
+    color: #c14f4f;
+    font-style: italic;
+    margin-bottom: 6px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .title {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <div class="logo">ENG<br>HUB</div>
+        <div class="title">QUANTIFIERS</div>
+        <div class="note">Discuss the rules below and create your own examples.</div>
+    </div>
+
+    <div class="grid">
+
+        <div class="card">
+            <h3>MUCH</h3>
+            <p>Used with uncountable nouns (usually in negative sentences and questions) to indicate a large quantity.</p>
+            <ul class="examples">
+                <li>There isn’t much sugar in this cake.</li>
+                <li>Do we have much oil left?</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>MANY</h3>
+            <p>Used with countable nouns (usually in negative sentences and questions) to indicate a large quantity.</p>
+            <ul class="examples">
+                <li>There aren’t many eggs in this recipe.</li>
+                <li>Do you have many spoons?</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>A LOT OF / LOTS OF</h3>
+            <p>Used with both countable and uncountable nouns to indicate a large quantity.</p>
+            <ul class="examples">
+                <li>We need a lot of potatoes.</li>
+                <li>I want a lot of cream.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>NO</h3>
+            <p>Used with both countable and uncountable nouns in positive sentences to mean zero.</p>
+            <ul class="examples">
+                <li>There are no carrots left.</li>
+                <li>There is no water in the glass.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>A LITTLE</h3>
+            <p>Used with uncountable nouns to indicate a small quantity.</p>
+            <ul class="examples">
+                <li>She put a little butter on the bread.</li>
+                <li>I would like a little sugar.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>A FEW</h3>
+            <p>Used with countable nouns to indicate a small quantity.</p>
+            <ul class="examples">
+                <li>I have a few apples.</li>
+                <li>There are a few spoons.</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>SOME</h3>
+            <p>Used in positive sentences and offers/requests.</p>
+            <ul class="examples">
+                <li>She used some flour.</li>
+                <li>Would you like some water?</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>ANY</h3>
+            <p>Used in negative sentences and questions.</p>
+            <ul class="examples">
+                <li>Do we have any milk?</li>
+                <li>I don’t have any tomatoes.</li>
+            </ul>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
